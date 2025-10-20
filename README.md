@@ -78,4 +78,4 @@ streamlit run app.py
 
 ---
 
-프로젝트에 대해 더 수정하거나, `requirements.txt`를 자동으로 채워 넣어 드리거나, `model/pipe.pkl`을 분석해 정확한 의존성을 추출해 드릴까요?
+
