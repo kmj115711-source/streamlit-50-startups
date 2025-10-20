@@ -28,6 +28,3 @@ def run_home():
     sns.heatmap(corr, annot=True, cmap='Blues', ax=ax)
     st.pyplot(fig)
 
-    if submitted:
-        st.info('이 화면은 예시 입력만 보여줍니다. ML 메뉴에서 학습된 모델로 예측을 실행하세요.')
-        st.write({'R&D Spend': rd, 'Administration': admin, 'Marketing Spend': mkt, 'State': state})
